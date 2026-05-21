@@ -1,0 +1,7 @@
+# Large model files - download separately
+*.task
+*.tflite
+*.pb
+__pycache__/
+*.pyc
+.env
